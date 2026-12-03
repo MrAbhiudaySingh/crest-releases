@@ -1,0 +1,37 @@
+CREST END-USER LICENCE
+
+Copyright (c) 2026 Ancorlinez. All rights reserved.
+
+By installing or using Crest you agree to this licence.
+
+1. What you may do. Ancorlinez grants you a free, personal, non-exclusive, non-transferable
+   licence to install and use Crest on computers you own or control, for personal or work use.
+
+2. What you may not do. You may not sell, rent, sublicense or redistribute Crest or its installer
+   (link to the official download page instead); modify it or create derivative works of it; or
+   decompile, disassemble or reverse engineer it, except where the law allows this despite this
+   licence.
+
+3. Ownership. Crest is licensed, not sold. Ancorlinez keeps all rights not expressly granted here,
+   including all copyright and other intellectual property in Crest.
+
+4. Updates. Crest checks for and installs updates from Ancorlinez's official release page. Updates
+   are covered by this licence unless they come with a different one.
+
+5. Your data. Your settings, lists, saved keys and calendar link stay on your computer. Crest sends
+   only what a feature needs to the service that provides it: track names to the lyrics services,
+   your chosen city (rounded to about 1 km) to the weather service, currency codes to the exchange
+   rate service, your questions to Google Gemini under your own key when you use Ask, and requests
+   to GitHub to check for updates.
+
+6. Third-party software. Crest includes open-source components (such as Electron, Chromium and
+   React) that remain under their own licences, which this licence does not limit.
+
+7. No warranty. Crest is provided "as is", without warranty of any kind, express or implied,
+   including fitness for a particular purpose and non-infringement.
+
+8. Limitation of liability. To the extent the law allows, Ancorlinez is not liable for any
+   indirect, incidental or consequential damages, or loss of data or profits, arising from your
+   use of Crest.
+
+9. Ending. This licence ends automatically if you break its terms. You must then uninstall Crest.

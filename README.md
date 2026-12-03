@@ -2,7 +2,7 @@
 
 # Crest
 
-A dynamic island for Windows: a small pill at the top of your screen for music and synced lyrics,
+A dynamic island for Windows, by Ancorlinez: a small pill at the top of your screen for music and synced lyrics,
 widgets, timers, a to-do list with reminders, quick answers and translation, and more. It steps out
 of the way when it would cover tabs or text, and comes back when you point at the top edge.
 
@@ -27,5 +27,7 @@ Windows 10 or 11, 64-bit.
 
 ---
 
-This repository holds only the installers. Crest is built on
-[Proland](https://github.com/HarshaXR/Proland) by HarshaXR.
+This repository holds only the installers. Crest is free to install and use under the
+[Crest End-User Licence](LICENSE.txt).
+
+© 2026 Ancorlinez. All rights reserved. Crest is built on Proland by HarshaXR.
